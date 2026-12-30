@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AGNIX Browser</title>
+  <meta name="description" content="Privacy Policy for AGNIX Browser (com.agnix.browser) on Android.">
+  <link rel="icon" type="image/png" href="agnix-icon-512.png">
+  <style>
+    :root {
+      --bg: #fff8f3;
+      --surface: #ffffff;
+      --surface-soft: #fff0e6;
+      --text: #23130b;
+      --muted: #6b4a3a;
+      --border: #e8cfc0;
+      --accent: #c2410c;
+      --accent-soft: #ffedd5;
+      --ember: #ff6a1a;
+      --flame: #e5361b;
+      --gold: #ffb547;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d0806;
+        --surface: #17100c;
+        --surface-soft: #221712;
+        --text: #f3e9e2;
+        --muted: #c8b2a4;
+        --border: #3a2a22;
+        --accent: #ff7a1a;
+        --accent-soft: #2d180c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+      background: linear-gradient(180deg, rgba(255, 106, 26, 0.12) 0%, var(--bg) 280px);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+    }
+    .brand-name {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      background: linear-gradient(135deg, var(--gold), var(--ember), var(--flame));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1.1;
+    }
+    .brand-sub {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .summary-box {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 0 0 24px;
+      font-size: 15px;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 19px;
+      color: var(--text);
+    }
+    p, li {
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    [hidden] { display: none !important; }
+    @media (max-width: 520px) {
+      .card { padding: 20px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="agnix-icon-512.png" alt="AGNIX logo" width="56" height="56">
+        <div>
+          <div class="brand-name">AGNIX</div>
+          <div class="brand-sub">Privacy Policy · <code>com.agnix.browser</code></div>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" id="btn-en" aria-pressed="true">English</button>
+        <button type="button" id="btn-bn" aria-pressed="false" lang="bn">বাংলা</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <section id="content-en" lang="en">
+        <h1>Privacy Policy</h1>
+        <div class="meta">
+          <strong>Effective date:</strong> December 30, 2026 &nbsp;·&nbsp;
+          <strong>App:</strong> AGNIX Browser (<code>com.agnix.browser</code>) &nbsp;·&nbsp;
+          <strong>Developer:</strong> Onlineteach (AGNIX)
+        </div>
+
+        <div class="summary-box">
+          <strong>Short version:</strong> AGNIX Browser is designed around local-first privacy. Your bookmarks, browsing history, and settings stay only on your phone. We do not collect accounts, browsing history, private tabs, or device identifiers. This release contains no in-app ads or analytics SDKs.
+        </div>
+
+        <h2>1. Information Stored Only on Your Device</h2>
+        <p>The following data is stored exclusively inside your phone and is never transmitted to our servers:</p>
+        <ul>
+          <li><strong>Bookmarks</strong> you save inside AGNIX.</li>
+          <li><strong>Browsing history</strong> (normal tabs only). History is automatically deleted after 90 days, and you can delete individual items or clear all data at any time from <em>History → Clear data</em>.</li>
+          <li><strong>App preferences</strong> such as Dark Mode and Ad Blocking settings.</li>
+          <li><strong>Website data</strong> (cookies, site storage, and cache) managed locally by Android System WebView.</li>
+          <li><strong>Downloaded files</strong> saved to your device's public Downloads folder only after you confirm each download.</li>
+        </ul>
+        <p>Android cloud backup and device-to-device transfer are disabled (<code>allowBackup="false"</code> and <code>data_extraction_rules.xml</code>), so AGNIX data is not copied off your phone by Android backup.</p>
+
+        <h2>2. Private Tabs</h2>
+        <ul>
+          <li>Each private session runs in its own isolated WebView profile, separate from normal tabs and previous private sessions.</li>
+          <li>Private tabs are never recorded in history and are never restored after closing the app.</li>
+          <li>Screenshots and Recents previews are blocked while any private tab is open.</li>
+          <li>When all private tabs are closed, that profile is removed from your device (at the latest on the next app start).</li>
+          <li>Files you explicitly choose to download from a private tab remain in your Downloads folder.</li>
+          <li>Websites you visit, your internet service provider, and your workplace or school network can still see your network activity.</li>
+        </ul>
+
+        <h2>3. Network Requests &amp; Remote Shortcut Feed</h2>
+        <ul>
+          <li>When you browse websites or search, your device connects directly to those websites and the search provider (default: Google). Those third-party services are governed by their own privacy policies.</li>
+          <li>When a remote feed server is enabled in a release build, AGNIX sends a plain, anonymous HTTPS <code>GET</code> request to download updated home-screen shortcut categories, announcements, and minimum-version notices. No cookies, account details, device identifiers, bookmarks, or browsing history are sent.</li>
+          <li>Android System WebView usage metrics opt-out is enabled (<code>android.webkit.WebView.MetricsOptOut = true</code>).</li>
+        </ul>
+
+        <h2>4. Built-in Ad Blocking</h2>
+        <p>AGNIX includes an optional on-device ad and tracker domain blocker (toggleable from the ⋮ menu). Matching happens completely locally using a bundled domain list; no browsing URLs are sent anywhere to check them.</p>
+
+        <h2>5. Advertising &amp; Analytics</h2>
+        <p>This version of AGNIX Browser contains <strong>no third-party analytics SDKs</strong> and <strong>no in-app advertising SDKs</strong>. If advertising (such as Google AdMob) is added in a future update, this Privacy Policy, the Google Play Data Safety disclosure, and required consent prompts will be updated before that release.</p>
+
+        <h2>6. Security Practices</h2>
+        <ul>
+          <li>Dangerous URI schemes (<code>javascript:</code>, <code>file:</code>, <code>content:</code>, <code>data:</code>, <code>chrome:</code>, <code>view-source:</code>) are blocked from loading as pages.</li>
+          <li>No JavaScript-to-Android native bridge is exposed to web pages.</li>
+          <li>TLS/SSL certificate errors are never ignored, mixed HTTP content inside HTTPS pages is blocked, and Safe Browsing is enabled where supported by Android System WebView.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>AGNIX Browser is a general-purpose web browser and is not directed at children under 13.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this policy as AGNIX evolves. Any updates will be published on this page with a revised effective date.</p>
+
+        <h2>9. Contact</h2>
+        <!-- Replace with your support email if preferred -->
+        <p>If you have questions about privacy or AGNIX Browser, please open an issue on our public contact page: <a href="https://github.com/Essanshekh/agnix-privacy/issues">github.com/Essanshekh/agnix-privacy/issues</a>.</p>
+      </section>
+
+      <section id="content-bn" lang="bn" hidden>
+        <h1>গোপনীয়তা নীতি</h1>
+        <div class="meta">
+          <strong>কার্যকর তারিখ:</strong> ৩০ ডিসেম্বর ২০২৬ &nbsp;·&nbsp;
+          <strong>অ্যাপ:</strong> AGNIX Browser (<code>com.agnix.browser</code>) &nbsp;·&nbsp;
+          <strong>ডেভেলপার:</strong> Onlineteach (AGNIX)
+        </div>
+
+        <div class="summary-box">
+          <strong>সংক্ষেপে:</strong> AGNIX Browser আপনার গোপনীয়তাকে সর্বোচ্চ গুরুত্ব দিয়ে তৈরি। আপনার বুকমার্ক, ব্রাউজিং ইতিহাস ও সেটিংস শুধু আপনার ফোনেই থাকে। আমরা কোনো অ্যাকাউন্ট, ব্রাউজিং ইতিহাস, প্রাইভেট ট্যাব বা ডিভাইস আইডি সংগ্রহ করি না। এই সংস্করণে কোনো ইন-অ্যাপ বিজ্ঞাপন বা অ্যানালিটিক্স SDK নেই।
+        </div>
+
+        <h2>১. যে তথ্য শুধু আপনার ফোনেই সংরক্ষিত থাকে</h2>
+        <p>নিচের তথ্যগুলো শুধুমাত্র আপনার ফোনে থাকে এবং কখনো আমাদের সার্ভারে পাঠানো হয় না:</p>
+        <ul>
+          <li><strong>বুকমার্ক:</strong> আপনি যে পেজগুলো AGNIX-এ সংরক্ষণ করেন।</li>
+          <li><strong>ব্রাউজিং ইতিহাস:</strong> শুধু সাধারণ ট্যাবের জন্য। ৯০ দিন পর ইতিহাস নিজে থেকেই মুছে যায়। যেকোনো সময় <em>ইতিহাস → ডেটা মুছুন</em> থেকে একক বা সব ডেটা মুছতে পারবেন।</li>
+          <li><strong>অ্যাপ সেটিংস:</strong> ডার্ক মোড এবং বিজ্ঞাপন ব্লক করার পছন্দ।</li>
+          <li><strong>ওয়েবসাইট ডেটা:</strong> কুকি, সাইট স্টোরেজ ও ক্যাশ (Android System WebView দ্বারা ফোনেই পরিচালিত)।</li>
+          <li><strong>ডাউনলোড করা ফাইল:</strong> আপনার অনুমতির পরই ফোনের Downloads ফোল্ডারে সংরক্ষিত হয়।</li>
+        </ul>
+        <p>Android ক্লাউড ব্যাকআপ এবং ডিভাইস-টু-ডিভাইস ট্রান্সফার বন্ধ করা আছে (<code>allowBackup="false"</code> এবং <code>data_extraction_rules.xml</code>), তাই Android ব্যাকআপ AGNIX-এর ডেটা ফোনের বাইরে কপি করে না।</p>
+
+        <h2>২. প্রাইভেট ট্যাব</h2>
+        <ul>
+          <li>প্রতিটি প্রাইভেট সেশন আলাদা WebView প্রোফাইলে চলে, যা সাধারণ ট্যাব ও আগের প্রাইভেট সেশন থেকে সম্পূর্ণ পৃথক।</li>
+          <li>প্রাইভেট ট্যাব কখনো ইতিহাসে যোগ হয় না এবং অ্যাপ বন্ধ করলে পুনরায় ফিরে আসে না।</li>
+          <li>প্রাইভেট ট্যাব খোলা থাকলে স্ক্রিনশট ও Recents প্রিভিউ বন্ধ থাকে।</li>
+          <li>সব প্রাইভেট ট্যাব বন্ধ করলে সেই প্রোফাইলের ডেটা ফোন থেকে মুছে ফেলা হয় (দেরি হলেও পরের বার অ্যাপ চালু হলে)।</li>
+          <li>প্রাইভেট ট্যাব থেকে ডাউনলোড করা ফাইল Downloads ফোল্ডারে থেকে যায়।</li>
+          <li>আপনি যে ওয়েবসাইটে যান, আপনার ইন্টারনেট সেবাদাতা এবং অফিস বা স্কুল নেটওয়ার্ক তবুও আপনার কার্যকলাপ দেখতে পারে।</li>
+        </ul>
+
+        <h2>৩. নেটওয়ার্ক সংযোগ ও রিমোট শর্টকাট ফিড</h2>
+        <ul>
+          <li>ওয়েবসাইট বা সার্চ ব্যবহার করার সময় আপনার ফোন সরাসরি সেই ওয়েবসাইট ও সার্চ সেবাদাতার (ডিফল্ট: Google) সাথে যুক্ত হয়। সেগুলোর নিজস্ব গোপনীয়তা নীতি প্রযোজ্য।</li>
+          <li>রিলিজ বিল্ডে রিমোট ফিড সার্ভার চালু থাকলে AGNIX হোম স্ক্রিনের শর্টকাট, ঘোষণা ও আপডেট নোটিশ আনার জন্য একটি সাধারণ ও নামহীন HTTPS <code>GET</code> অনুরোধ পাঠায়। এতে কোনো কুকি, অ্যাকাউন্ট, ডিভাইস আইডি, বুকমার্ক বা ইতিহাস পাঠানো হয় না।</li>
+          <li>Android System WebView-এর ব্যবহারজনিত মেট্রিক্স পাঠানো বন্ধ করা আছে (<code>android.webkit.WebView.MetricsOptOut = true</code>)।</li>
+        </ul>
+
+        <h2>৪. বিল্ট-ইন বিজ্ঞাপন ব্লক</h2>
+        <p>AGNIX-এ ঐচ্ছিক অন-ডিভাইস বিজ্ঞাপন ও ট্র্যাকার ব্লকার রয়েছে (⋮ মেনু থেকে চালু/বন্ধ করা যায়)। ডোমেইন যাচাই সম্পূর্ণভাবে আপনার ফোনের ভেতরেই হয়; কোনো URL বাইরে পাঠানো হয় না।</p>
+
+        <h2>৫. বিজ্ঞাপন ও অ্যানালিটিক্স</h2>
+        <p>AGNIX Browser-এর এই সংস্করণে <strong>কোনো থার্ড-পার্টি অ্যানালিটিক্স SDK</strong> বা <strong>ইন-অ্যাপ বিজ্ঞাপন SDK</strong> নেই। ভবিষ্যতে বিজ্ঞাপন (যেমন Google AdMob) যুক্ত করা হলে সেই আপডেটের আগে এই নীতি, Google Play Data Safety ঘোষণা এবং প্রয়োজনীয় সম্মতি বার্তা হালনাগাদ করা হবে।</p>
+
+        <h2>৬. নিরাপত্তা ব্যবস্থা</h2>
+        <ul>
+          <li>ক্ষতিকর স্কিম (<code>javascript:</code>, <code>file:</code>, <code>content:</code>, <code>data:</code>, <code>chrome:</code>, <code>view-source:</code>) পেজ হিসেবে লোড হওয়া ব্লক করা হয়।</li>
+          <li>ওয়েব পেজের জন্য কোনো JavaScript-to-Android নেটিভ ব্রিজ উন্মুক্ত নয়।</li>
+          <li>TLS/SSL সার্টিফিকেট ত্রুটি কখনো উপেক্ষা করা হয় না, HTTPS পেজে HTTP কন্টেন্ট ব্লক থাকে এবং Safe Browsing চালু থাকে।</li>
+        </ul>
+
+        <h2>৭. শিশুদের গোপনীয়তা</h2>
+        <p>AGNIX Browser একটি সাধারণ ওয়েব ব্রাউজার এবং ১৩ বছরের কম বয়সী শিশুদের লক্ষ্য করে তৈরি নয়।</p>
+
+        <h2>৮. নীতির পরিবর্তন</h2>
+        <p>সময়ের সাথে এই নীতি হালনাগাদ হতে পারে। যেকোনো পরিবর্তন নতুন কার্যকর তারিখসহ এই পেজেই প্রকাশ করা হবে।</p>
+
+        <h2>৯. যোগাযোগ</h2>
+        <p>গোপনীয়তা বা AGNIX Browser সম্পর্কে কোনো প্রশ্ন থাকলে আমাদের পাবলিক যোগাযোগ পেজে ইস্যু খুলুন: <a href="https://github.com/Essanshekh/agnix-privacy/issues">github.com/Essanshekh/agnix-privacy/issues</a>।</p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 AGNIX Browser · Onlineteach
+    </footer>
+  </div>
+
+  <script>
+    const btnEn = document.getElementById("btn-en");
+    const btnBn = document.getElementById("btn-bn");
+    const en = document.getElementById("content-en");
+    const bn = document.getElementById("content-bn");
+    function setLang(lang) {
+      const isBn = lang === "bn";
+      en.hidden = isBn;
+      bn.hidden = !isBn;
+      btnEn.setAttribute("aria-pressed", String(!isBn));
+      btnBn.setAttribute("aria-pressed", String(isBn));
+      document.documentElement.lang = lang;
+    }
+    btnEn.addEventListener("click", () => setLang("en"));
+    btnBn.addEventListener("click", () => setLang("bn"));
+    if (navigator.language && navigator.language.toLowerCase().startsWith("bn")) setLang("bn");
+  </script>
+</body>
+</html>
